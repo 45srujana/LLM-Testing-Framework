@@ -1,0 +1,28 @@
+<html><head><title>LLM Testing Report</title>
+    <style>body { font-family: Arial; }table { border-collapse: collapse; width: 80%; margin:auto; }th, td { border:1px solid black; padding:10px; text-align:center; }th { background-color:#333; color:white; }.pass { background-color:#4CAF50; color:white; }.fail
+    { background-color:#f44336; color:white; }</style></head>
+<body>
+<h2 style='text-align:center'>LLM Model Comparison Report</h2>
+<table>
+    <tr>
+    <th>Prompt</th>
+        <th>ChatGPT Result</th>
+        <th>Claude Result</th>
+    </tr><tr>
+    <td>What is 2+2?</td>
+    <td class='pass'>PASS</td>
+    <td class='pass'>PASS</td>
+</tr>
+    <tr>
+    <td>Capital of India?</td>
+    <td class='pass'>PASS</td>
+        <td class='pass'>PASS</td>
+    </tr>
+    <tr>
+        <td>Largest planet in our solar system?</td>
+        <td class='fail'>FAIL</td>
+        <td class='fail'>FAIL</td>
+    </tr>
+</table>
+</body>
+</html>
